@@ -1,0 +1,80 @@
+---
+title: Button
+description: A button component.
+---
+
+```astro live
+---
+import { Button } from "wf-components";
+---
+
+<Button iconName="arrow-up-right" text='Medium Button Primary' />
+```
+
+## Props
+
+### `variant`
+**Optional** 
+Defaults to `primary`, the options are: `primary`, `secondary`, `link`, and `dropdown`.
+
+```astro live
+---
+import { Button } from "wf-components";
+---
+
+<Button variant="primary" iconName="arrow-up-right" text='Button Primary' />
+<Button variant="secondary" iconName="arrow-up-right" text='Button Secondary' />
+<Button variant="link" iconName="arrow-up-right" text='Button Link' />
+<Button dropdown iconName="chevron-down" text='Dropdown Button Primary' />
+```
+
+### `size` 
+{/* **(string)** <br/><br/> */}
+**Optional** 
+The size of the card, defaults to `md` and the options are `sm`, `md`, and `lg`.
+
+```astro live
+---
+import { Button } from "wf-components";
+---
+<Button size="sm" iconName="arrow-up-right" text='Button Small' />
+<Button size="md" iconName="arrow-up-right" text='Button Medium' />
+<Button size="lg" iconName="arrow-up-right" text='Button Large' />
+```
+
+### `disabled`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+If the button is disabled, it will not be clickable.
+```astro live
+---
+import { Button } from "wf-components";
+---
+
+<Button disabled variant="primary" iconName="arrow-up-right" text='Button Primary' />
+<Button disabled variant="secondary" iconName="arrow-up-right" text='Button Secondary' />
+<Button disabled variant="link" iconName="arrow-up-right" text='Button Link' />
+<Button disabled dropdown iconName="chevron-down" text='Dropdown Button Primary' />
+```
+
+### `iconName`
+{/* **(string)** <br/><br/> */}
+**Optional**
+If you'd like an icon to be displayed on the right side of the button, you can pass the icon name here.
+
+
+### `text`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+The text that will be displayed in the button.
+
+### `href`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+The button link.
+
+
+### `dropdown`
+{/* **(boolean)** <br/><br/> */}
+**Optional**
+If you'd like for the button to be a dropdown, you can pass `true` here.

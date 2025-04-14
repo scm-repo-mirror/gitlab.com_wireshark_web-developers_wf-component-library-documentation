@@ -1,0 +1,40 @@
+---
+title: Header
+description: A simple header component.
+---
+
+```astro live
+---
+import { Header } from "wf-components";
+---
+
+<Header>This is a Header component.</Header>
+```
+
+## Props
+
+### `as`
+Defaults to `h1`.
+The type of header component to display. Can be `h1`, `h2`, `h3`, `h4`, `h5`, or `h6`.
+
+```astro live
+---
+import { Header } from "wf-components";
+---
+<Header as="h1">This is a h1 component.</Header>
+<Header as="h2">This is a h2 component.</Header>
+<Header as="h3">This is a h3 component.</Header>
+<Header as="h4">This is a h4 component.</Header>
+<Header as="h5">This is a h5 component.</Header>
+<Header as="h6">This is a h6 component.</Header>
+```
+
+### `size`
+In some cases a bigger header is needed, the size prop has a `hero` option for this purpose.
+
+```astro live
+---
+import { Header } from "wf-components";
+---
+<Header size="hero">This is a hero header component.</Header>
+```

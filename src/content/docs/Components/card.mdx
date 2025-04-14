@@ -1,0 +1,83 @@
+---
+title: Card
+description: A card component.
+---
+
+```astro live
+---
+import { Card } from "wf-components";
+---
+
+<Card headline="Headline Default" subHeadline="Test Subheadline" linkText="Link" />
+```
+
+## Props
+
+### `variant`
+**Optional**
+Defaults to `default`, the options are: `default`, `download`, `link`, `blog`, and `youtube`.
+
+```astro live
+---
+import { Card } from "wf-components";
+---
+
+<Card variant="default" headline="Headline Default" subHeadline="Test Subheadline" linkText="Link" />
+```
+
+```astro live
+---
+import { Card } from "wf-components";
+---
+<Card variant="link" headline="Headline Link" subHeadline="Test Subheadline" linkText="Link" />
+```
+
+```astro live
+---
+import { Card } from "wf-components";
+---
+<Card variant="download" headline="Headline Download" subHeadline="Test Subheadline" linkText="Link" />
+```
+```astro live
+---
+import { Card } from "wf-components";
+---
+<Card variant="blog" category="Category" date={"10-24-2024"} headline="Headline Blog" subHeadline="Test Subheadline" linkText="Link" />
+```
+```astro live
+---
+import { Card } from "wf-components";
+---
+<Card variant="youtube" headline="Headline YouTube" subHeadline="a month ago" linkUrl="https://www.youtube.com/embed/pUbSQySgGUA?si=OGVkRgF4Y6aC2ik9" />
+```
+
+
+### `headline` 
+{/* **(string)** <br/><br/> */}
+**Required**
+The headline/title of the card.
+
+### `subHeadline`
+{/* **(string)** <br/><br/> */}
+**Required**
+The sub headline or description of the card.
+
+### `linkText`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+The text that will be displayed in the link.
+
+### `linkUrl`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+The actual URL that the link will point to, or the URL of the embedded YouTube video.
+
+### `date`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+For the `blog` variant, the date of the blog post.
+
+### `category`
+{/* **(string)** <br/><br/> */}
+**Optional**
+For the `blog` variant, the category of the blog post.

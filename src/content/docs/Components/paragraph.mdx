@@ -1,0 +1,39 @@
+---
+title: Paragraph
+description: A simple paragraph component.
+---
+import { Paragraph } from "wf-components";
+
+```astro live
+---
+import { Paragraph } from "wf-components";
+---
+
+<Paragraph>This is a simple paragraph component.</Paragraph>
+```
+
+## Props
+
+### `size`
+Defaults to `md`.
+The size of the paragraph. Can be `xs`, `sm`, `md`, or `lg`.
+
+```astro live
+---
+import { Paragraph } from "wf-components";
+---
+<Paragraph size="lg">This is a simple paragraph component.</Paragraph>
+<Paragraph size="md">This is a simple paragraph component.</Paragraph>
+<Paragraph size="sm">This is a simple paragraph component.</Paragraph>
+<Paragraph size="xs">This is a simple paragraph component.</Paragraph>
+```
+
+### `text`
+The text to display in the paragraph.
+
+```astro live
+---
+import { Paragraph } from "wf-components";
+---
+<Paragraph text="This is a simple paragraph component." />
+```
