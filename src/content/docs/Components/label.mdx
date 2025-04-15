@@ -1,0 +1,36 @@
+---
+title: Label
+description: A label component for inputs.
+---
+
+```astro live
+---
+import { Label } from "wf-components";
+--- 
+<Label>Label text</Label>
+```
+
+## Props
+
+### `color`
+**Optional**
+The color of the label, defaults to `default` and the options are `default` & `brighter`.
+
+```astro live
+---
+import { Label } from "wf-components";
+---
+<Label color="default">Default Label</Label>
+<Label color="brighter">Brighter Label</Label>
+```
+
+### `disabled`
+**Optional**
+If the label is disabled, it will not be clickable.
+
+```astro live
+---
+import { Label } from "wf-components";
+---
+<Label disabled>Disabled Label</Label>
+```

@@ -16,4 +16,12 @@ import { Input } from "wf-components";
 **Optional**
 The label for the input field.
 
-### `iconName`
+### `errorMessage`
+**Optional**
+The error message to display when the input is invalid or there's an error.
+
+```astro live
+---
+import { Input } from "wf-components";
+---
+<Input label="Input Label" errorMessage="This is an error message" placeholder="Placeholder text" />

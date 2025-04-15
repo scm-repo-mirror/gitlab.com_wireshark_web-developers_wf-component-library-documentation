@@ -1,0 +1,55 @@
+---
+title: Link
+description: A link component.
+---
+
+```astro live
+---
+import { Link } from "wf-components";
+---
+
+<Link iconName="arrow-up-right" text='Medium Link Primary' />
+```
+
+## Props
+
+### `size`
+**Optional** 
+Defaults to `md`, the options are: `sm`, `md`, and `lg`.
+
+```astro live
+---
+import { Link } from "wf-components";
+---
+
+<Link size="sm" iconName="arrow-up-right" text='Link Primary' />
+<Link size="md" iconName="arrow-up-right" text='Link Primary' />
+<Link size="lg" iconName="arrow-up-right" text='Link Primary' />
+```
+
+### `disabled`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+If the link is disabled, it will not be clickable.
+```astro live
+---
+import { Link } from "wf-components";
+---
+
+<Link disabled iconName="arrow-up-right" text='Link Primary' />
+```
+
+### `iconName`
+{/* **(string)** <br/><br/> */}
+**Optional**
+If you'd like an icon to be displayed on the right side of the link, you can pass the icon name here.
+
+### `text`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+The text that will be displayed in the link.
+
+### `href`
+{/* **(string)** <br/><br/> */}
+**Optional** 
+The url of the link.

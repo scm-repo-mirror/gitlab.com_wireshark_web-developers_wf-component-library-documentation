@@ -13,6 +13,43 @@
   border: none;
 }
 
+.sl-markdown-content a:not(:where(.not-content *)).disabled {
+  color: var(--color-action-disabled-text);
+}
+
+.sl-markdown-content a:hover:not(:where(.not-content *)).disabled {
+  color: var(--color-action-disabled-text);
+}
+
+.sl-markdown-content a:not(:where(.not-content *)) {
+  color: var(--color-action);
+}
+
+.sl-markdown-content a:hover:not(:where(.not-content *)) {
+  color: var(--color-action-hover);
+}
+
+/* For the accordion component */
+.sl-markdown-content details:not(:where(.not-content *)) {
+  border: 0;
+}
+
+.sl-markdown-content details:not(:where(.not-content *)).wrapper {
+  border-top-color: var(--color-border);
+}
+
+.sl-markdown-content summary:not(:where(.not-content *))::before {
+  content: none;
+}
+
+.sl-markdown-content summary:not(:where(.not-content *)) {
+  font-weight: 400;
+  color: var(--color-text-headline)
+}
+.sl-markdown-content summary:hover:not(:where(.not-content *)) {
+  text-decoration: underline;
+}
+
 * {
 	margin: revert-layer;
 }
