@@ -34,5 +34,4 @@ export default defineConfig({
   publicDir: 'static',
 
 	site: 'https://wireshark.gitlab.io',
-	base: '/wf-component-library/',
 });
