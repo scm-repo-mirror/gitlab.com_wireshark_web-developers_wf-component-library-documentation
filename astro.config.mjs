@@ -20,7 +20,7 @@ export default defineConfig({
           ],
 					customCss: ['/src/styles/global.css'],
 					logo: {
-						src: './public/shark-fin.svg',
+						src: './static/shark-fin.svg',
 					},
 					favicon: 'shark-fin.svg',
       }),
