@@ -30,4 +30,9 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
+	outDir: 'public',
+  publicDir: 'static',
+
+	site: 'https://wireshark.gitlab.io',
+	base: '/wf-component-library/',
 });
