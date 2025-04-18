@@ -31,7 +31,7 @@
 
 /* For the accordion component */
 .sl-markdown-content details:not(:where(.not-content *)) {
-  border: 0;
+  border-left: 0;
 }
 
 .sl-markdown-content details:not(:where(.not-content *)).wrapper {
@@ -48,6 +48,24 @@
 }
 .sl-markdown-content summary:hover:not(:where(.not-content *)) {
   text-decoration: underline;
+}
+
+.sl-markdown-content details:not([open]):hover:not(:where(.not-content *)), .sl-markdown-content details:has(> summary:hover):not(:where(.not-content *)) {
+  border-color: var(--color-border);
+}
+
+.sl-markdown-content li > :is(:last-child:not(li, ul, ol, a, strong, em, del, span, input, code, br, script, :where(.not-content *)), :not(script):has(~ script:last-child):not(:has(~ :not(script)))) {
+  margin-bottom: 0;
+}
+
+/* Carousel styles */
+.sl-markdown-content :not(a, strong, em, del, span, input, code, br, div, p, hr) + :not(a, strong, em, del, span, input, code, br, div, p, hr :where(.not-content *)) {
+  margin-top: 0;
+}
+
+/* List styles */
+.live-code-layout {
+  position: relative;
 }
 
 * {

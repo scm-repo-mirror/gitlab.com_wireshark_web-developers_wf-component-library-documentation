@@ -16,6 +16,6 @@
     "astro-live-code": "^0.0.5",
     "sharp": "^0.32.5",
     "tailwindcss": "^4.1.3",
-    "wf-components": "^0.0.10"
+    "wf-components": "^0.0.13"
   }
 }
